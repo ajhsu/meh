@@ -28,10 +28,15 @@ Cloudflare hosts the site as static files on Workers, the current form of Cloudf
   - `assets`: the icon (`icon.svg`, and `favicon.png` for older browsers), the app captures in
     `screenshots`, the photos for the feature demos in `photos`, and `hero.png`, the picture for link
     previews. The captures and the photos are JPEG copies of the store materials in the app repo.
-  - `_headers`: the security headers. The only script is the Cloudflare Web Analytics beacon, which Cloudflare adds to each page.
-    The feature demos are CSS animations, and they stop when the system asks for less motion.
+  - `track.js`: cookieless first-party script that posts anonymous page, click, scroll, and section
+    counts to `/e`.
+  - `_headers`: the security headers, allowing only `/track.js` and Cloudflare's Web Analytics
+    beacon. The feature demos are CSS animations, and they stop when the system asks for less motion.
+- `src/worker.js`: handles `POST /e` and writes anonymous event counts to Cloudflare Workers
+  Analytics Engine (`site_events`). Static files continue to be served directly by Cloudflare
+  Static Assets.
 - `wrangler.jsonc`: the Worker `meh-app`. It serves `public` on meh-app.com, with no workers.dev
-  address and no request logs.
+  address.
 - `www`: the Worker `meh-app-www`. It redirects www.meh-app.com to meh-app.com, because static files
   cannot redirect by host name.
 - `index.html` and `privacy.html` at the top: redirects for the old GitHub Pages addresses,

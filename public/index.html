@@ -21,9 +21,9 @@
 <div class="wrap top">
   <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="26" height="26">Meh</a>
   <nav>
-    <a href="#view">Features</a>
-    <a href="privacy">Privacy</a>
-    <a href="https://github.com/ajhsu/meh/issues/new/choose">Report a bug</a>
+    <a href="#view" data-track-target="nav" data-track-placement="header" data-track-detail="features">Features</a>
+    <a href="privacy" data-track-target="privacy" data-track-placement="header">Privacy</a>
+    <a href="https://github.com/ajhsu/meh/issues/new/choose" data-track-target="github-issues" data-track-placement="header">Report a bug</a>
   </nav>
 </div>
 
@@ -32,7 +32,7 @@
   <h1>Meh</h1>
   <p class="tag">Just another image viewer.</p>
   <p class="sub">Yet lightweight and fast.</p>
-  <div class="get"><a class="badge" href="https://apps.microsoft.com/detail/9NHWZRF0MXQX?referrer=appbadge&amp;mode=full"><img src="assets/ms-badge.svg" alt="Get it from Microsoft" width="161" height="44"></a><a class="badge" href="https://apps.apple.com/app/meh-another-image-viewer/id6839908854?mt=12"><img src="assets/mac-badge.svg" alt="Download on the Mac App Store" width="156" height="40"></a></div>
+  <div class="get"><a class="badge" href="https://apps.microsoft.com/detail/9NHWZRF0MXQX?referrer=appbadge&amp;mode=full&amp;cid=meh-site-hero" data-track-target="ms-store" data-track-placement="hero"><img src="assets/ms-badge.svg" alt="Get it from Microsoft" width="161" height="44"></a><a class="badge" href="https://apps.apple.com/app/meh-another-image-viewer/id6839908854?mt=12" data-track-target="mac-app-store" data-track-placement="hero"><img src="assets/mac-badge.svg" alt="Download on the Mac App Store" width="156" height="40"></a></div>
   <p class="fine">Free for Windows and Mac. No ads and no data collection.</p>
 </header>
 
@@ -46,7 +46,7 @@
 </div>
 
 <main>
-<section class="wrap lead" id="fast">
+<section class="wrap lead" id="fast" data-track-section="fast">
   <p class="eyebrow">Fast and light</p>
   <h2>No splash screen. No spinner. Just the photo.</h2>
   <p class="intro">Meh is native code that draws with your graphics card. Start it with a 10-megapixel photo, and the photo is on screen in about a fifth of a second. Then Meh uses no CPU until you do something.</p>
@@ -73,13 +73,13 @@
   <p class="note muted">Measured on a Snapdragon X laptop with Windows 11: the release build, warm starts, and the median of 7 runs with a 3840 × 2550 JPEG. With that photo open, Meh used 0 ms of CPU time in 10 idle seconds. The 120 Hz pan test ran on a Mac mini M4. Download sizes are for the Microsoft Store packages.</p>
 </section>
 
-<section class="wrap chapter" id="view">
+<section class="wrap chapter" id="view" data-track-section="view">
   <p class="eyebrow">For looking</p>
   <h2>An image viewer first.</h2>
   <p>Open a photo from Explorer or Finder, and it is there. Step through the folder, zoom in close, and read the details.</p>
 </section>
 
-<section class="wrap feat" id="files">
+<section class="wrap feat" id="files" data-track-section="files">
   <div class="copy">
     <p class="eyebrow">Files</p>
     <h2>Opens the images you already have.</h2>
@@ -98,7 +98,7 @@
   </div>
 </section>
 
-<section class="wrap feat flip" id="zoom">
+<section class="wrap feat flip" id="zoom" data-track-section="zoom">
   <div class="copy">
     <p class="eyebrow">Zoom</p>
     <h2>Get close. Down to the pixel.</h2>
@@ -115,7 +115,7 @@
   </div>
 </section>
 
-<section class="wrap feat" id="themes">
+<section class="wrap feat" id="themes" data-track-section="themes">
   <div class="copy">
     <p class="eyebrow">Light and dark</p>
     <h2>Light, dark, or whatever your system says.</h2>
@@ -129,13 +129,13 @@
   </div>
 </section>
 
-<section class="wrap chapter" id="edit">
+<section class="wrap chapter" id="edit" data-track-section="edit">
   <p class="eyebrow">For the small fixes</p>
   <h2>And it fixes the usual things.</h2>
   <p>Crop, turn, resize, mark up, measure, and stitch. It is not a full photo editor, though: no exposure or curves, and no camera RAW files.</p>
 </section>
 
-<section class="wrap feat" id="crop">
+<section class="wrap feat" id="crop" data-track-section="crop">
   <div class="copy">
     <p class="eyebrow">Crop</p>
     <h2>Drag a box. Press Enter.</h2>
@@ -149,7 +149,7 @@
   </div>
 </section>
 
-<section class="wrap feat flip" id="turn">
+<section class="wrap feat flip" id="turn" data-track-section="turn">
   <div class="copy">
     <p class="eyebrow">Rotate, flip, and resize</p>
     <h2>Sideways photo? Fixed.</h2>
@@ -161,7 +161,7 @@
   </div>
 </section>
 
-<section class="wrap feat" id="draw">
+<section class="wrap feat" id="draw" data-track-section="draw">
   <div class="copy">
     <p class="eyebrow">Mark up</p>
     <h2>Circle it. Point at it. Write on it.</h2>
@@ -181,7 +181,7 @@
   </div>
 </section>
 
-<section class="wrap feat flip" id="paste">
+<section class="wrap feat flip" id="paste" data-track-section="paste">
   <div class="copy">
     <p class="eyebrow">Paste and copy</p>
     <h2>Paste it, fix it, copy it back.</h2>
@@ -196,7 +196,7 @@
   </div>
 </section>
 
-<section class="wrap feat" id="measure">
+<section class="wrap feat" id="measure" data-track-section="measure">
   <div class="copy">
     <p class="eyebrow">Measure</p>
     <h2>How big is that, exactly?</h2>
@@ -214,7 +214,7 @@
   </div>
 </section>
 
-<section class="wrap feat flip" id="stitch">
+<section class="wrap feat flip" id="stitch" data-track-section="stitch">
   <div class="copy">
     <p class="eyebrow">Stitch</p>
     <h2>Two images, one picture.</h2>
@@ -227,7 +227,7 @@
   </div>
 </section>
 
-<section class="wrap feat" id="find">
+<section class="wrap feat" id="find" data-track-section="find">
   <div class="copy">
     <p class="eyebrow">Commands</p>
     <h2>Can't find it? Type it.</h2>
@@ -247,7 +247,7 @@
   </div>
 </section>
 
-<section class="wrap closing">
+<section class="wrap closing" id="download" data-track-section="closing">
   <div>
     <h3>Runs on</h3>
     <ul class="runs">
@@ -255,21 +255,22 @@
       <li>Arm and x64 PCs</li>
       <li>macOS 12 or later, on Apple silicon and Intel</li>
     </ul>
-    <p class="store"><a class="badge" href="https://apps.microsoft.com/detail/9NHWZRF0MXQX?referrer=appbadge&amp;mode=full"><img src="assets/ms-badge.svg" alt="Get it from Microsoft" width="161" height="44" loading="lazy"></a><a class="badge" href="https://apps.apple.com/app/meh-another-image-viewer/id6839908854?mt=12"><img src="assets/mac-badge.svg" alt="Download on the Mac App Store" width="156" height="40" loading="lazy"></a></p>
+    <p class="store"><a class="badge" href="https://apps.microsoft.com/detail/9NHWZRF0MXQX?referrer=appbadge&amp;mode=full&amp;cid=meh-site-bottom" data-track-target="ms-store" data-track-placement="bottom"><img src="assets/ms-badge.svg" alt="Get it from Microsoft" width="161" height="44" loading="lazy"></a><a class="badge" href="https://apps.apple.com/app/meh-another-image-viewer/id6839908854?mt=12" data-track-target="mac-app-store" data-track-placement="bottom"><img src="assets/mac-badge.svg" alt="Download on the Mac App Store" width="156" height="40" loading="lazy"></a></p>
   </div>
   <div>
     <h3>What it doesn't have</h3>
     <ul class="nots"><li>Ads</li><li>Data collection</li><li>Internet connection</li></ul>
-    <p>Your images stay on your device. <a href="privacy">Read the privacy policy</a>.</p>
+    <p>Your images stay on your device. <a href="privacy" data-track-target="privacy" data-track-placement="bottom">Read the privacy policy</a>.</p>
   </div>
 </section>
 </main>
 
 <footer class="wrap foot">
   <span>© 2026 AJ.H</span>
-  <a href="privacy">Privacy policy</a>
-  <a href="https://github.com/ajhsu/meh/issues/new/choose">Report a bug</a>
-  <a href="https://github.com/ajhsu/meh/blob/main/public/assets/PHOTO-CREDITS.md">Photo credits</a>
+  <a href="privacy" data-track-target="privacy" data-track-placement="footer">Privacy policy</a>
+  <a href="https://github.com/ajhsu/meh/issues/new/choose" data-track-target="github-issues" data-track-placement="footer">Report a bug</a>
+  <a href="https://github.com/ajhsu/meh/blob/main/public/assets/PHOTO-CREDITS.md" data-track-target="photo-credits" data-track-placement="footer">Photo credits</a>
 </footer>
+<script src="/track.js" defer data-site="meh"></script>
 </body>
 </html>
