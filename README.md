@@ -4,6 +4,7 @@ Just another image viewer for Windows and macOS, with the everyday edits. No acc
 
 - Website: https://meh-app.com/
 - Microsoft Store: https://apps.microsoft.com/detail/9NHWZRF0MXQX
+- Mac App Store: https://apps.apple.com/app/meh-another-image-viewer/id6839908854?mt=12
 - Privacy policy: https://meh-app.com/privacy
 - Report a bug or ask for a feature: [open an issue](https://github.com/ajhsu/meh/issues/new/choose)
 
